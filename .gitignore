@@ -1,0 +1,62 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+my_venv/
+.venv/
+venv/
+env/
+ENV/
+
+# Local editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment and local config
+.env
+.env.*
+*.local
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Build/package outputs
+build/
+dist/
+*.egg-info/
+
+# Generated handwriting collection data
+Data/
+Participants/
+Merged_Data*/
+aligned_csv/
+aligned_images/
+png/
+png_cropped/
+png_norm/
+pdf/
+ps/
+master_feature_index.csv
+updated_master_feature_index.csv
+
+# Large/raw capture artifacts
+*.avi
+*.mp4
+*.mov
+*.mkv
+*.ps
