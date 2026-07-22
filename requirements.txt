@@ -34,7 +34,7 @@ rosidl-typesupport-fastrtps-cpp==2.2.4
 rosidl-typesupport-introspection-c==3.1.8
 rosidl-typesupport-introspection-cpp==3.1.8
 rpyutils==0.2.2
-setuptools==82.0.1
+setuptools==83.0.0
 six==1.17.0
 statistics-msgs==1.2.2
 std-msgs==4.9.1
